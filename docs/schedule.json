@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-01",
-  "date_label": "2026年12月1日（火）",
-  "leave_time": "06:03",
+  "date": "2026-12-02",
+  "date_label": "2026年12月2日（水）",
+  "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
-  "slack_minutes": 26.5,
-  "makespan_minutes": 63.5,
-  "bento_minutes": 26.0,
+  "slack_minutes": 27.5,
+  "makespan_minutes": 62.5,
+  "bento_minutes": 28.0,
   "timeline": [
     {
       "type": "task",
@@ -22,10 +22,10 @@
     {
       "type": "task",
       "id": "bento_1",
-      "name": "冷凍ブロッコリーを耐熱皿に出してレンジ加熱",
+      "name": "冷凍からあげをレンジで加熱する",
       "start": "05:00",
-      "end": "05:02",
-      "seconds": 120,
+      "end": "05:04",
+      "seconds": 240,
       "attended": false,
       "background": false,
       "kind": "bento"
@@ -66,10 +66,21 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "卵液を作る（卵2個＋みりん・砂糖・塩）",
-      "start": "05:07",
-      "end": "05:10",
+      "name": "冷凍いんげんとブロッコリーをまとめてレンジ解凍する",
+      "start": "05:04",
+      "end": "05:07",
       "seconds": 180,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_3",
+      "name": "めんつゆ・マヨ・みりんを混ぜてたれを作る",
+      "start": "05:07",
+      "end": "05:09",
+      "seconds": 120,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -87,37 +98,22 @@
     },
     {
       "type": "task",
-      "id": "bento_3",
-      "name": "厚焼き卵を焼く",
-      "start": "05:10",
-      "end": "05:16",
-      "seconds": 360,
+      "id": "bento_4",
+      "name": "ブロッコリーの水気を切ってごま塩で和える",
+      "start": "05:09",
+      "end": "05:12",
+      "seconds": 180,
       "attended": true,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "task",
-      "id": "bento_4",
-      "name": "厚焼き卵を取り出して粗熱を取る",
-      "start": "05:16",
-      "end": "05:20",
-      "seconds": 240,
-      "attended": false,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "gap",
-      "seconds": 240
-    },
-    {
-      "type": "task",
       "id": "bento_5",
-      "name": "同じフライパンで冷凍いんげんを炒め、ケチャップ・こしょうでからめる",
-      "start": "05:20",
-      "end": "05:25",
-      "seconds": 300,
+      "name": "フライパンでいんげんをバターしょうゆで炒める",
+      "start": "05:12",
+      "end": "05:16",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -125,17 +121,28 @@
     {
       "type": "task",
       "id": "bento_6",
-      "name": "ブロッコリーの水気を切り、ごま油・塩・ごまで和える",
-      "start": "05:25",
-      "end": "05:27",
-      "seconds": 120,
+      "name": "同じフライパンでからあげにたれを絡める",
+      "start": "05:16",
+      "end": "05:20",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
     },
     {
+      "type": "task",
+      "id": "bento_7",
+      "name": "おかずの粗熱を取る",
+      "start": "05:20",
+      "end": "05:25",
+      "seconds": 300,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
       "type": "gap",
-      "seconds": 600
+      "seconds": 1020
     },
     {
       "type": "task",
@@ -172,11 +179,11 @@
     },
     {
       "type": "task",
-      "id": "bento_7",
-      "name": "厚焼き卵を切り、おかずを弁当箱に詰める",
+      "id": "bento_8",
+      "name": "おかずを弁当箱に詰めてごまをふる",
       "start": "05:55",
-      "end": "05:59",
-      "seconds": 240,
+      "end": "05:58",
+      "seconds": 180,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -185,8 +192,8 @@
       "type": "task",
       "id": "bento_pack",
       "name": "お弁当に詰める",
-      "start": "05:59",
-      "end": "06:03",
+      "start": "05:58",
+      "end": "06:02",
       "seconds": 240,
       "attended": true,
       "background": false,
@@ -194,7 +201,7 @@
     }
   ],
   "menu": {
-    "menu_name": "甘みりん厚焼き卵弁当",
+    "menu_name": "冷凍からあげのおろし風めんつゆだれ弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
@@ -202,74 +209,80 @@
         "uses_stock": []
       },
       {
-        "name": "甘みりん厚焼き卵",
-        "note": "卵2個にみりん・砂糖・塩少々を混ぜ、油をひいた卵焼き器で2〜3回に分けて巻き焼く。",
+        "name": "冷凍からあげのめんつゆマヨだれ",
+        "note": "レンジで加熱した冷凍からあげを、めんつゆ・マヨ・みりんのたれでフライパンに絡める。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんのケチャップ炒め",
-        "note": "凍ったままフライパンで炒め、ケチャップ・こしょうでからめる。",
+        "name": "冷凍いんげんのバターしょうゆ炒め",
+        "note": "解凍したいんげんをバターとしょうゆでさっと炒める。",
         "uses_stock": []
       },
       {
         "name": "冷凍ブロッコリーのごま塩和え",
-        "note": "レンジ解凍して水気を切り、ごま油・塩・白ごまで和える。",
+        "note": "レンジ解凍して水気を切り、ごまと塩で和える。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "冷凍ブロッコリーを耐熱皿に出してレンジ加熱",
-        "minutes": 2,
+        "name": "冷凍からあげをレンジで加熱する",
+        "minutes": 4,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "卵液を作る（卵2個＋みりん・砂糖・塩）",
+        "name": "冷凍いんげんとブロッコリーをまとめてレンジ解凍する",
+        "minutes": 3,
+        "attended": false,
+        "needs_rice": false
+      },
+      {
+        "name": "めんつゆ・マヨ・みりんを混ぜてたれを作る",
+        "minutes": 2,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "ブロッコリーの水気を切ってごま塩で和える",
         "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "厚焼き卵を焼く",
-        "minutes": 6,
+        "name": "フライパンでいんげんをバターしょうゆで炒める",
+        "minutes": 4,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "厚焼き卵を取り出して粗熱を取る",
+        "name": "同じフライパンでからあげにたれを絡める",
         "minutes": 4,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "おかずの粗熱を取る",
+        "minutes": 5,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "同じフライパンで冷凍いんげんを炒め、ケチャップ・こしょうでからめる",
-        "minutes": 5,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "ブロッコリーの水気を切り、ごま油・塩・ごまで和える",
-        "minutes": 2,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "厚焼き卵を切り、おかずを弁当箱に詰める",
-        "minutes": 4,
+        "name": "おかずを弁当箱に詰めてごまをふる",
+        "minutes": 3,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "3日連続の冷凍おかず主菜が続いたので、久しぶりに卵メインで気分転換を。前夜に卵液だけ作って冷蔵しておくと朝が3分短縮できます。",
+    "comment": "在庫登録がないので常備の冷凍食品だけで完結する構成にしました。直近3日の卵・餃子・しゅうまいを避け、からあげをたれ違いで再登場させています。",
     "_usage": {
-      "input_tokens": 3599,
-      "output_tokens": 1076
+      "input_tokens": 3578,
+      "output_tokens": 884
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-11-30 05:15 JST"
+  "generated_at": "2026-12-01 10:36 JST"
 }
