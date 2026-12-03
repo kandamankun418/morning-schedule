@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
-  "date_label": "2026年12月3日（木）",
+  "date": "2026-12-04",
+  "date_label": "2026年12月4日（金）",
   "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
   "slack_minutes": 27.5,
   "makespan_minutes": 62.5,
-  "bento_minutes": 27.0,
+  "bento_minutes": 23.0,
   "timeline": [
     {
       "type": "task",
@@ -22,10 +22,10 @@
     {
       "type": "task",
       "id": "bento_1",
-      "name": "冷凍しゅうまい・いんげん・ブロッコリーを耐熱皿に出してレンジ加熱",
+      "name": "冷凍ブロッコリーといんげんをレンジ加熱する",
       "start": "05:00",
-      "end": "05:04",
-      "seconds": 240,
+      "end": "05:03",
+      "seconds": 180,
       "attended": false,
       "background": false,
       "kind": "bento"
@@ -66,7 +66,7 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "ケチャップ・しょうゆ・みりんを混ぜてたれを作る",
+      "name": "卵2個をマヨネーズ・塩と溶き混ぜる",
       "start": "05:07",
       "end": "05:09",
       "seconds": 120,
@@ -88,10 +88,10 @@
     {
       "type": "task",
       "id": "bento_3",
-      "name": "ブロッコリーの水気を切り、塩こしょう・ごま油・白ごまで和える",
+      "name": "フライパンで炒り卵をふんわり炒める",
       "start": "05:09",
-      "end": "05:12",
-      "seconds": 180,
+      "end": "05:13",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -99,9 +99,9 @@
     {
       "type": "task",
       "id": "bento_4",
-      "name": "フライパンにバターを溶かし、いんげんを炒めてめんつゆで味付け",
-      "start": "05:12",
-      "end": "05:16",
+      "name": "同じフライパンでいんげんを甘辛ごま炒めにする",
+      "start": "05:13",
+      "end": "05:17",
       "seconds": 240,
       "attended": true,
       "background": false,
@@ -110,20 +110,9 @@
     {
       "type": "task",
       "id": "bento_5",
-      "name": "同じフライパンでしゅうまいを焼き色がつくまで焼く",
-      "start": "05:16",
-      "end": "05:20",
-      "seconds": 240,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_6",
-      "name": "たれを加えて煮からめ、照りを出す",
-      "start": "05:20",
-      "end": "05:22",
+      "name": "ブロッコリーの水気を切っておかかしょうゆで和える",
+      "start": "05:17",
+      "end": "05:19",
       "seconds": 120,
       "attended": true,
       "background": false,
@@ -131,10 +120,10 @@
     },
     {
       "type": "task",
-      "id": "bento_7",
+      "id": "bento_6",
       "name": "おかずの粗熱を取る",
-      "start": "05:22",
-      "end": "05:27",
+      "start": "05:19",
+      "end": "05:24",
       "seconds": 300,
       "attended": false,
       "background": false,
@@ -142,7 +131,7 @@
     },
     {
       "type": "gap",
-      "seconds": 900
+      "seconds": 1080
     },
     {
       "type": "task",
@@ -179,8 +168,8 @@
     },
     {
       "type": "task",
-      "id": "bento_8",
-      "name": "おかずをお弁当箱に詰める",
+      "id": "bento_7",
+      "name": "おかずを弁当箱に詰める",
       "start": "05:55",
       "end": "05:58",
       "seconds": 180,
@@ -201,62 +190,56 @@
     }
   ],
   "menu": {
-    "menu_name": "冷凍しゅうまいのケチャップ照り焼き弁当",
+    "menu_name": "のり塩風マヨ炒り卵弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
-        "note": "炊きあがったごはんを詰め、白ごまをふる。",
+        "note": "炊きあがったごはんを弁当箱に詰め、白ごまをふる。",
         "uses_stock": []
       },
       {
-        "name": "冷凍しゅうまいのケチャップ照り焼き",
-        "note": "レンジ加熱したしゅうまいをフライパンで焼き、ケチャップ・しょうゆ・みりんのたれを絡める。",
+        "name": "マヨふんわり炒り卵",
+        "note": "卵2個にマヨネーズ小さじ1・塩少々を混ぜ、油をひいたフライパンで大きめにふんわり炒める。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんのめんつゆバター炒め",
-        "note": "解凍したいんげんをバターで炒め、めんつゆで味付け。",
+        "name": "冷凍ブロッコリーのおかかしょうゆ和え",
+        "note": "レンジ解凍して水気を切り、しょうゆ少々とかつお節で和える。",
         "uses_stock": []
       },
       {
-        "name": "冷凍ブロッコリーの塩こしょうごま和え",
-        "note": "レンジ解凍して水気を切り、塩こしょうとごま油・白ごまで和える。",
+        "name": "冷凍いんげんの甘辛ごま炒め",
+        "note": "解凍したいんげんを油で炒め、しょうゆ・みりん各小さじ1で絡めて白ごまをふる。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "冷凍しゅうまい・いんげん・ブロッコリーを耐熱皿に出してレンジ加熱",
-        "minutes": 4,
+        "name": "冷凍ブロッコリーといんげんをレンジ加熱する",
+        "minutes": 3,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "ケチャップ・しょうゆ・みりんを混ぜてたれを作る",
+        "name": "卵2個をマヨネーズ・塩と溶き混ぜる",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "ブロッコリーの水気を切り、塩こしょう・ごま油・白ごまで和える",
-        "minutes": 3,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "フライパンにバターを溶かし、いんげんを炒めてめんつゆで味付け",
+        "name": "フライパンで炒り卵をふんわり炒める",
         "minutes": 4,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "同じフライパンでしゅうまいを焼き色がつくまで焼く",
+        "name": "同じフライパンでいんげんを甘辛ごま炒めにする",
         "minutes": 4,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "たれを加えて煮からめ、照りを出す",
+        "name": "ブロッコリーの水気を切っておかかしょうゆで和える",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
@@ -268,21 +251,21 @@
         "needs_rice": false
       },
       {
-        "name": "おかずをお弁当箱に詰める",
+        "name": "おかずを弁当箱に詰める",
         "minutes": 3,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "在庫登録がないので常備の冷凍食品と調味料だけで完結する構成にしました。手を動かすのは約18分、炊飯待ち30分に収まります。",
+    "comment": "3日以内に出していない卵メインで、炒り卵なら焼き固める手間がなく朝が速いです。炊飯待ちの30分に十分収まります。",
     "_usage": {
-      "input_tokens": 3577,
-      "output_tokens": 1007
+      "input_tokens": 3582,
+      "output_tokens": 732
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-02 19:33 JST"
+  "generated_at": "2026-12-03 23:51 JST"
 }
