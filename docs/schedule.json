@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
-  "date_label": "2026年12月4日（金）",
+  "date": "2026-12-06",
+  "date_label": "2026年12月6日（日）",
   "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
   "slack_minutes": 27.5,
   "makespan_minutes": 62.5,
-  "bento_minutes": 23.0,
+  "bento_minutes": 30.0,
   "timeline": [
     {
       "type": "task",
@@ -66,7 +66,7 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "卵2個をマヨネーズ・塩と溶き混ぜる",
+      "name": "照り焼きのたれ（しょうゆ・みりん・砂糖・酒）を小皿で合わせる",
       "start": "05:07",
       "end": "05:09",
       "seconds": 120,
@@ -88,7 +88,7 @@
     {
       "type": "task",
       "id": "bento_3",
-      "name": "フライパンで炒り卵をふんわり炒める",
+      "name": "フライパンに油をひき、冷凍餃子を並べて焼く",
       "start": "05:09",
       "end": "05:13",
       "seconds": 240,
@@ -99,31 +99,9 @@
     {
       "type": "task",
       "id": "bento_4",
-      "name": "同じフライパンでいんげんを甘辛ごま炒めにする",
+      "name": "水を少量加えてふたをし、蒸し焼きにする",
       "start": "05:13",
-      "end": "05:17",
-      "seconds": 240,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_5",
-      "name": "ブロッコリーの水気を切っておかかしょうゆで和える",
-      "start": "05:17",
-      "end": "05:19",
-      "seconds": 120,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_6",
-      "name": "おかずの粗熱を取る",
-      "start": "05:19",
-      "end": "05:24",
+      "end": "05:18",
       "seconds": 300,
       "attended": false,
       "background": false,
@@ -131,7 +109,55 @@
     },
     {
       "type": "gap",
-      "seconds": 1080
+      "seconds": 300
+    },
+    {
+      "type": "task",
+      "id": "bento_5",
+      "name": "ブロッコリーの水気を切り、マヨネーズとこしょうで和える",
+      "start": "05:18",
+      "end": "05:21",
+      "seconds": 180,
+      "attended": true,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_6",
+      "name": "ふたを取って水分を飛ばし、たれを絡めて餃子を仕上げる",
+      "start": "05:21",
+      "end": "05:24",
+      "seconds": 180,
+      "attended": true,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_7",
+      "name": "空いたフライパンでいんげんを炒め、めんつゆとごまで味付け",
+      "start": "05:24",
+      "end": "05:27",
+      "seconds": 180,
+      "attended": true,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_8",
+      "name": "おかずの粗熱を取る",
+      "start": "05:27",
+      "end": "05:31",
+      "seconds": 240,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "gap",
+      "seconds": 600
     },
     {
       "type": "task",
@@ -168,7 +194,7 @@
     },
     {
       "type": "task",
-      "id": "bento_7",
+      "id": "bento_9",
       "name": "おかずを弁当箱に詰める",
       "start": "05:55",
       "end": "05:58",
@@ -190,7 +216,7 @@
     }
   ],
   "menu": {
-    "menu_name": "のり塩風マヨ炒り卵弁当",
+    "menu_name": "冷凍餃子の甘辛しょうゆ照り焼き弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
@@ -198,18 +224,18 @@
         "uses_stock": []
       },
       {
-        "name": "マヨふんわり炒り卵",
-        "note": "卵2個にマヨネーズ小さじ1・塩少々を混ぜ、油をひいたフライパンで大きめにふんわり炒める。",
+        "name": "冷凍餃子の甘辛しょうゆ照り焼き",
+        "note": "冷凍餃子を凍ったままフライパンで焼き、しょうゆ・みりん・砂糖のたれを絡める。",
         "uses_stock": []
       },
       {
-        "name": "冷凍ブロッコリーのおかかしょうゆ和え",
-        "note": "レンジ解凍して水気を切り、しょうゆ少々とかつお節で和える。",
+        "name": "冷凍いんげんのめんつゆごま炒め",
+        "note": "レンジ解凍したいんげんを油で炒め、めんつゆと白ごまで味付け。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんの甘辛ごま炒め",
-        "note": "解凍したいんげんを油で炒め、しょうゆ・みりん各小さじ1で絡めて白ごまをふる。",
+        "name": "冷凍ブロッコリーのマヨこしょう和え",
+        "note": "レンジ加熱して水気を切り、マヨネーズと粗びきこしょうで和える。",
         "uses_stock": []
       }
     ],
@@ -221,32 +247,44 @@
         "needs_rice": false
       },
       {
-        "name": "卵2個をマヨネーズ・塩と溶き混ぜる",
+        "name": "照り焼きのたれ（しょうゆ・みりん・砂糖・酒）を小皿で合わせる",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "フライパンで炒り卵をふんわり炒める",
+        "name": "フライパンに油をひき、冷凍餃子を並べて焼く",
         "minutes": 4,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "同じフライパンでいんげんを甘辛ごま炒めにする",
-        "minutes": 4,
+        "name": "水を少量加えてふたをし、蒸し焼きにする",
+        "minutes": 5,
+        "attended": false,
+        "needs_rice": false
+      },
+      {
+        "name": "ブロッコリーの水気を切り、マヨネーズとこしょうで和える",
+        "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "ブロッコリーの水気を切っておかかしょうゆで和える",
-        "minutes": 2,
+        "name": "ふたを取って水分を飛ばし、たれを絡めて餃子を仕上げる",
+        "minutes": 3,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "空いたフライパンでいんげんを炒め、めんつゆとごまで味付け",
+        "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
         "name": "おかずの粗熱を取る",
-        "minutes": 5,
+        "minutes": 4,
         "attended": false,
         "needs_rice": false
       },
@@ -258,14 +296,14 @@
       }
     ],
     "stock_consumed": [],
-    "comment": "3日以内に出していない卵メインで、炒り卵なら焼き固める手間がなく朝が速いです。炊飯待ちの30分に十分収まります。",
+    "comment": "在庫登録がないので常備の冷凍餃子・冷凍野菜で組みました。餃子の蒸し焼き中にブロッコリーを和えると炊飯待ちの30分に余裕で収まります。",
     "_usage": {
-      "input_tokens": 3582,
-      "output_tokens": 732
+      "input_tokens": 3566,
+      "output_tokens": 1096
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-03 23:51 JST"
+  "generated_at": "2026-12-05 05:36 JST"
 }
