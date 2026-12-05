@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "date_label": "2026年12月6日（日）",
+  "date": "2026-12-07",
+  "date_label": "2026年12月7日（月）",
   "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
   "slack_minutes": 27.5,
   "makespan_minutes": 62.5,
-  "bento_minutes": 30.0,
+  "bento_minutes": 27.0,
   "timeline": [
     {
       "type": "task",
@@ -22,10 +22,10 @@
     {
       "type": "task",
       "id": "bento_1",
-      "name": "冷凍ブロッコリーといんげんをレンジ加熱する",
+      "name": "冷凍ブロッコリーを耐熱皿に並べてレンジ加熱",
       "start": "05:00",
-      "end": "05:03",
-      "seconds": 180,
+      "end": "05:02",
+      "seconds": 120,
       "attended": false,
       "background": false,
       "kind": "bento"
@@ -66,10 +66,10 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "照り焼きのたれ（しょうゆ・みりん・砂糖・酒）を小皿で合わせる",
+      "name": "卵2個を溶き、ケチャップだれ（ケチャップ・しょうゆ・みりん）を混ぜておく",
       "start": "05:07",
-      "end": "05:09",
-      "seconds": 120,
+      "end": "05:10",
+      "seconds": 180,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -88,10 +88,10 @@
     {
       "type": "task",
       "id": "bento_3",
-      "name": "フライパンに油をひき、冷凍餃子を並べて焼く",
-      "start": "05:09",
-      "end": "05:13",
-      "seconds": 240,
+      "name": "ブロッコリーの水気を切り、マヨ・塩こしょうで和える",
+      "start": "05:10",
+      "end": "05:12",
+      "seconds": 120,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -99,25 +99,21 @@
     {
       "type": "task",
       "id": "bento_4",
-      "name": "水を少量加えてふたをし、蒸し焼きにする",
-      "start": "05:13",
-      "end": "05:18",
+      "name": "フライパンで冷凍いんげんを炒め、めんつゆとおかかを絡める",
+      "start": "05:12",
+      "end": "05:17",
       "seconds": 300,
-      "attended": false,
+      "attended": true,
       "background": false,
       "kind": "bento"
     },
     {
-      "type": "gap",
-      "seconds": 300
-    },
-    {
       "type": "task",
       "id": "bento_5",
-      "name": "ブロッコリーの水気を切り、マヨネーズとこしょうで和える",
-      "start": "05:18",
-      "end": "05:21",
-      "seconds": 180,
+      "name": "同じフライパンでオムレツを焼く",
+      "start": "05:17",
+      "end": "05:22",
+      "seconds": 300,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -125,10 +121,10 @@
     {
       "type": "task",
       "id": "bento_6",
-      "name": "ふたを取って水分を飛ばし、たれを絡めて餃子を仕上げる",
-      "start": "05:21",
+      "name": "オムレツにケチャップだれを絡めて火を止める",
+      "start": "05:22",
       "end": "05:24",
-      "seconds": 180,
+      "seconds": 120,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -136,28 +132,17 @@
     {
       "type": "task",
       "id": "bento_7",
-      "name": "空いたフライパンでいんげんを炒め、めんつゆとごまで味付け",
-      "start": "05:24",
-      "end": "05:27",
-      "seconds": 180,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_8",
       "name": "おかずの粗熱を取る",
-      "start": "05:27",
-      "end": "05:31",
-      "seconds": 240,
+      "start": "05:24",
+      "end": "05:29",
+      "seconds": 300,
       "attended": false,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "gap",
-      "seconds": 600
+      "seconds": 780
     },
     {
       "type": "task",
@@ -194,8 +179,8 @@
     },
     {
       "type": "task",
-      "id": "bento_9",
-      "name": "おかずを弁当箱に詰める",
+      "id": "bento_8",
+      "name": "オムレツを切り分けておかずを詰める",
       "start": "05:55",
       "end": "05:58",
       "seconds": 180,
@@ -216,94 +201,88 @@
     }
   ],
   "menu": {
-    "menu_name": "冷凍餃子の甘辛しょうゆ照り焼き弁当",
+    "menu_name": "ケチャップ照り焼き風オムレツ弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
-        "note": "炊きあがったごはんを弁当箱に詰め、白ごまをふる。",
+        "note": "炊きあがったごはんを詰めて白ごまをふる。",
         "uses_stock": []
       },
       {
-        "name": "冷凍餃子の甘辛しょうゆ照り焼き",
-        "note": "冷凍餃子を凍ったままフライパンで焼き、しょうゆ・みりん・砂糖のたれを絡める。",
+        "name": "ケチャップ照り焼き風オムレツ",
+        "note": "溶き卵2個を半熟で巻き、ケチャップ・しょうゆ・みりんのたれを絡める。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんのめんつゆごま炒め",
-        "note": "レンジ解凍したいんげんを油で炒め、めんつゆと白ごまで味付け。",
+        "name": "冷凍ブロッコリーの塩こしょうマヨ和え",
+        "note": "レンジ解凍して水気を切り、マヨ・塩こしょうで和える。",
         "uses_stock": []
       },
       {
-        "name": "冷凍ブロッコリーのマヨこしょう和え",
-        "note": "レンジ加熱して水気を切り、マヨネーズと粗びきこしょうで和える。",
+        "name": "冷凍いんげんのめんつゆおかか炒め",
+        "note": "油で炒めてめんつゆとかつおぶしを絡める。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "冷凍ブロッコリーといんげんをレンジ加熱する",
-        "minutes": 3,
+        "name": "冷凍ブロッコリーを耐熱皿に並べてレンジ加熱",
+        "minutes": 2,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "照り焼きのたれ（しょうゆ・みりん・砂糖・酒）を小皿で合わせる",
+        "name": "卵2個を溶き、ケチャップだれ（ケチャップ・しょうゆ・みりん）を混ぜておく",
+        "minutes": 3,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "ブロッコリーの水気を切り、マヨ・塩こしょうで和える",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "フライパンに油をひき、冷凍餃子を並べて焼く",
-        "minutes": 4,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "水を少量加えてふたをし、蒸し焼きにする",
+        "name": "フライパンで冷凍いんげんを炒め、めんつゆとおかかを絡める",
         "minutes": 5,
-        "attended": false,
-        "needs_rice": false
-      },
-      {
-        "name": "ブロッコリーの水気を切り、マヨネーズとこしょうで和える",
-        "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "ふたを取って水分を飛ばし、たれを絡めて餃子を仕上げる",
-        "minutes": 3,
+        "name": "同じフライパンでオムレツを焼く",
+        "minutes": 5,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "空いたフライパンでいんげんを炒め、めんつゆとごまで味付け",
-        "minutes": 3,
+        "name": "オムレツにケチャップだれを絡めて火を止める",
+        "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
         "name": "おかずの粗熱を取る",
-        "minutes": 4,
+        "minutes": 5,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "おかずを弁当箱に詰める",
+        "name": "オムレツを切り分けておかずを詰める",
         "minutes": 3,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "在庫登録がないので常備の冷凍餃子・冷凍野菜で組みました。餃子の蒸し焼き中にブロッコリーを和えると炊飯待ちの30分に余裕で収まります。",
+    "comment": "直近で餃子・しゅうまい・からあげが続いたので、卵主菜をケチャップ照り焼き風にして変化をつけました。たれを前夜に混ぜておくと朝が2分短縮できます。",
     "_usage": {
-      "input_tokens": 3566,
-      "output_tokens": 1096
+      "input_tokens": 3572,
+      "output_tokens": 804
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-05 05:36 JST"
+  "generated_at": "2026-12-06 05:12 JST"
 }
