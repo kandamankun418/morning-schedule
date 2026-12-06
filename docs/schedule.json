@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "date_label": "2026年12月7日（月）",
+  "date": "2026-12-08",
+  "date_label": "2026年12月8日（火）",
   "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
@@ -22,10 +22,10 @@
     {
       "type": "task",
       "id": "bento_1",
-      "name": "冷凍ブロッコリーを耐熱皿に並べてレンジ加熱",
+      "name": "冷凍からあげをレンジ加熱（表示通り）",
       "start": "05:00",
-      "end": "05:02",
-      "seconds": 120,
+      "end": "05:04",
+      "seconds": 240,
       "attended": false,
       "background": false,
       "kind": "bento"
@@ -66,10 +66,21 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "卵2個を溶き、ケチャップだれ（ケチャップ・しょうゆ・みりん）を混ぜておく",
-      "start": "05:07",
-      "end": "05:10",
+      "name": "冷凍ブロッコリーをレンジ加熱",
+      "start": "05:04",
+      "end": "05:07",
       "seconds": 180,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_3",
+      "name": "甘酢だれを合わせる（酢・砂糖・しょうゆ・水）",
+      "start": "05:07",
+      "end": "05:09",
+      "seconds": 120,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -87,22 +98,11 @@
     },
     {
       "type": "task",
-      "id": "bento_3",
-      "name": "ブロッコリーの水気を切り、マヨ・塩こしょうで和える",
-      "start": "05:10",
-      "end": "05:12",
-      "seconds": 120,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
       "id": "bento_4",
-      "name": "フライパンで冷凍いんげんを炒め、めんつゆとおかかを絡める",
-      "start": "05:12",
-      "end": "05:17",
-      "seconds": 300,
+      "name": "フライパンでからあげにたれを煮からめる",
+      "start": "05:09",
+      "end": "05:13",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -110,9 +110,9 @@
     {
       "type": "task",
       "id": "bento_5",
-      "name": "同じフライパンでオムレツを焼く",
-      "start": "05:17",
-      "end": "05:22",
+      "name": "同じフライパンで冷凍いんげんを炒め、しょうゆとごまで味つけ",
+      "start": "05:13",
+      "end": "05:18",
       "seconds": 300,
       "attended": true,
       "background": false,
@@ -121,9 +121,9 @@
     {
       "type": "task",
       "id": "bento_6",
-      "name": "オムレツにケチャップだれを絡めて火を止める",
-      "start": "05:22",
-      "end": "05:24",
+      "name": "ブロッコリーの水気を切ってマヨ・塩こしょうで和える",
+      "start": "05:18",
+      "end": "05:20",
       "seconds": 120,
       "attended": true,
       "background": false,
@@ -133,16 +133,16 @@
       "type": "task",
       "id": "bento_7",
       "name": "おかずの粗熱を取る",
-      "start": "05:24",
-      "end": "05:29",
-      "seconds": 300,
+      "start": "05:20",
+      "end": "05:24",
+      "seconds": 240,
       "attended": false,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "gap",
-      "seconds": 780
+      "seconds": 1020
     },
     {
       "type": "task",
@@ -180,7 +180,7 @@
     {
       "type": "task",
       "id": "bento_8",
-      "name": "オムレツを切り分けておかずを詰める",
+      "name": "おかずを詰めて白ごまをふる",
       "start": "05:55",
       "end": "05:58",
       "seconds": 180,
@@ -201,7 +201,7 @@
     }
   ],
   "menu": {
-    "menu_name": "ケチャップ照り焼き風オムレツ弁当",
+    "menu_name": "冷凍からあげの甘酢だれ弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
@@ -209,80 +209,80 @@
         "uses_stock": []
       },
       {
-        "name": "ケチャップ照り焼き風オムレツ",
-        "note": "溶き卵2個を半熟で巻き、ケチャップ・しょうゆ・みりんのたれを絡める。",
+        "name": "冷凍からあげの甘酢だれ",
+        "note": "からあげをレンジ加熱後、フライパンで酢・砂糖・しょうゆのたれを煮からめる。",
         "uses_stock": []
       },
       {
         "name": "冷凍ブロッコリーの塩こしょうマヨ和え",
-        "note": "レンジ解凍して水気を切り、マヨ・塩こしょうで和える。",
+        "note": "レンジ加熱して水気を切り、マヨ・塩こしょうで和える。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんのめんつゆおかか炒め",
-        "note": "油で炒めてめんつゆとかつおぶしを絡める。",
+        "name": "冷凍いんげんのごましょうゆ炒め",
+        "note": "油で炒めてしょうゆを回しかけ、白ごまをふる。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "冷凍ブロッコリーを耐熱皿に並べてレンジ加熱",
-        "minutes": 2,
+        "name": "冷凍からあげをレンジ加熱（表示通り）",
+        "minutes": 4,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "卵2個を溶き、ケチャップだれ（ケチャップ・しょうゆ・みりん）を混ぜておく",
+        "name": "冷凍ブロッコリーをレンジ加熱",
         "minutes": 3,
-        "attended": true,
+        "attended": false,
         "needs_rice": false
       },
       {
-        "name": "ブロッコリーの水気を切り、マヨ・塩こしょうで和える",
+        "name": "甘酢だれを合わせる（酢・砂糖・しょうゆ・水）",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "フライパンで冷凍いんげんを炒め、めんつゆとおかかを絡める",
+        "name": "フライパンでからあげにたれを煮からめる",
+        "minutes": 4,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "同じフライパンで冷凍いんげんを炒め、しょうゆとごまで味つけ",
         "minutes": 5,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "同じフライパンでオムレツを焼く",
-        "minutes": 5,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "オムレツにケチャップだれを絡めて火を止める",
+        "name": "ブロッコリーの水気を切ってマヨ・塩こしょうで和える",
         "minutes": 2,
         "attended": true,
         "needs_rice": false
       },
       {
         "name": "おかずの粗熱を取る",
-        "minutes": 5,
+        "minutes": 4,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "オムレツを切り分けておかずを詰める",
+        "name": "おかずを詰めて白ごまをふる",
         "minutes": 3,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "直近で餃子・しゅうまい・からあげが続いたので、卵主菜をケチャップ照り焼き風にして変化をつけました。たれを前夜に混ぜておくと朝が2分短縮できます。",
+    "comment": "ここ数日続いた照り焼き・ケチャップ味から変えて、さっぱり甘酢だれにしました。たれは前夜に混ぜて冷蔵しておくと朝が2分短縮できます。",
     "_usage": {
       "input_tokens": 3572,
-      "output_tokens": 804
+      "output_tokens": 941
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-06 05:12 JST"
+  "generated_at": "2026-12-07 05:13 JST"
 }
