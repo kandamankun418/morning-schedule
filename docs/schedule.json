@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "date_label": "2026年12月10日（木）",
-  "leave_time": "06:02",
+  "date": "2026-12-11",
+  "date_label": "2026年12月11日（金）",
+  "leave_time": "06:03",
   "target_leave": "06:30",
   "latest_leave": "06:35",
-  "slack_minutes": 27.5,
-  "makespan_minutes": 62.5,
-  "bento_minutes": 35.0,
+  "slack_minutes": 26.5,
+  "makespan_minutes": 63.5,
+  "bento_minutes": 29.0,
   "timeline": [
     {
       "type": "task",
@@ -18,6 +18,17 @@
       "attended": true,
       "background": false,
       "kind": "fixed"
+    },
+    {
+      "type": "task",
+      "id": "bento_1",
+      "name": "冷凍ブロッコリーといんげんをレンジ加熱",
+      "start": "05:00",
+      "end": "05:03",
+      "seconds": 180,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
     },
     {
       "type": "task",
@@ -54,11 +65,11 @@
     },
     {
       "type": "task",
-      "id": "bento_1",
-      "name": "米を研いで炊飯スタート",
+      "id": "bento_2",
+      "name": "卵液を溶いて調味する",
       "start": "05:07",
-      "end": "05:11",
-      "seconds": 240,
+      "end": "05:10",
+      "seconds": 180,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -76,26 +87,11 @@
     },
     {
       "type": "task",
-      "id": "bento_2",
-      "name": "冷凍ブロッコリー・いんげんをレンジで解凍",
-      "start": "05:11",
-      "end": "05:15",
-      "seconds": 240,
-      "attended": false,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "gap",
-      "seconds": 240
-    },
-    {
-      "type": "task",
       "id": "bento_3",
-      "name": "フライパンに油をひき冷凍餃子を並べて焼き始める",
-      "start": "05:15",
-      "end": "05:18",
-      "seconds": 180,
+      "name": "卵焼きを巻きながら焼く",
+      "start": "05:10",
+      "end": "05:17",
+      "seconds": 420,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -103,9 +99,9 @@
     {
       "type": "task",
       "id": "bento_4",
-      "name": "水を入れフタをして蒸し焼き",
-      "start": "05:18",
-      "end": "05:23",
+      "name": "卵焼きを粗熱取り（そのまま置く）",
+      "start": "05:17",
+      "end": "05:22",
       "seconds": 300,
       "attended": false,
       "background": false,
@@ -118,10 +114,10 @@
     {
       "type": "task",
       "id": "bento_5",
-      "name": "ブロッコリーの水気を切り、めんつゆ・ごまで和える",
-      "start": "05:23",
+      "name": "いんげんをマヨしょうゆで炒める",
+      "start": "05:22",
       "end": "05:26",
-      "seconds": 180,
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -129,39 +125,17 @@
     {
       "type": "task",
       "id": "bento_6",
-      "name": "餃子のフタを取り水分を飛ばし、しょうゆ・みりん・粗びきこしょうを絡める",
+      "name": "ブロッコリーをおかかごまで和える",
       "start": "05:26",
-      "end": "05:30",
-      "seconds": 240,
+      "end": "05:29",
+      "seconds": 180,
       "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_7",
-      "name": "同じフライパンでいんげんを塩バター炒めにする",
-      "start": "05:30",
-      "end": "05:34",
-      "seconds": 240,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_8",
-      "name": "おかずを冷ます（バットに広げる）",
-      "start": "05:34",
-      "end": "05:39",
-      "seconds": 300,
-      "attended": false,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "gap",
-      "seconds": 180
+      "seconds": 480
     },
     {
       "type": "task",
@@ -198,11 +172,11 @@
     },
     {
       "type": "task",
-      "id": "bento_9",
-      "name": "おかずを弁当箱に詰める",
+      "id": "bento_7",
+      "name": "卵焼きを切っておかずを詰める",
       "start": "05:55",
-      "end": "05:58",
-      "seconds": 180,
+      "end": "05:59",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -211,8 +185,8 @@
       "type": "task",
       "id": "bento_pack",
       "name": "お弁当に詰める",
-      "start": "05:58",
-      "end": "06:02",
+      "start": "05:59",
+      "end": "06:03",
       "seconds": 240,
       "attended": true,
       "background": false,
@@ -220,94 +194,82 @@
     }
   ],
   "menu": {
-    "menu_name": "冷凍餃子の粗びきこしょうしょうゆ焼き弁当",
+    "menu_name": "だし風しょうゆ卵焼き弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
-        "note": "炊きたてごはんを弁当箱に詰め、白ごまをふる。",
+        "note": "炊きあがりに白ごまをふる。",
         "uses_stock": []
       },
       {
-        "name": "冷凍餃子の粗びきこしょうしょうゆ焼き",
-        "note": "フライパンで冷凍餃子を焼き、しょうゆ・みりん各小さじ1と粗びきこしょうを絡める。",
+        "name": "だし風しょうゆ卵焼き",
+        "note": "卵2個にめんつゆ・砂糖少々・水大さじ1を混ぜ、巻きながら焼く。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんの塩バター炒め",
-        "note": "解凍したいんげんをバター少々で炒め、塩こしょうで味付け。",
+        "name": "冷凍いんげんのマヨしょうゆ炒め",
+        "note": "レンジ解凍後、マヨで炒めてしょうゆをひと回し。",
         "uses_stock": []
       },
       {
-        "name": "冷凍ブロッコリーのめんつゆごま和え",
-        "note": "レンジ解凍して水気を切り、めんつゆ少々と白ごまで和える。",
+        "name": "冷凍ブロッコリーのおかかごま和え",
+        "note": "レンジ解凍し水気を切り、かつおぶし・ごま・しょうゆで和える。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "米を研いで炊飯スタート",
-        "minutes": 4,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "冷凍ブロッコリー・いんげんをレンジで解凍",
-        "minutes": 4,
+        "name": "冷凍ブロッコリーといんげんをレンジ加熱",
+        "minutes": 3,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "フライパンに油をひき冷凍餃子を並べて焼き始める",
+        "name": "卵液を溶いて調味する",
         "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "水を入れフタをして蒸し焼き",
+        "name": "卵焼きを巻きながら焼く",
+        "minutes": 7,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "卵焼きを粗熱取り（そのまま置く）",
         "minutes": 5,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "ブロッコリーの水気を切り、めんつゆ・ごまで和える",
-        "minutes": 3,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "餃子のフタを取り水分を飛ばし、しょうゆ・みりん・粗びきこしょうを絡める",
+        "name": "いんげんをマヨしょうゆで炒める",
         "minutes": 4,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "同じフライパンでいんげんを塩バター炒めにする",
-        "minutes": 4,
+        "name": "ブロッコリーをおかかごまで和える",
+        "minutes": 3,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "おかずを冷ます（バットに広げる）",
-        "minutes": 5,
-        "attended": false,
-        "needs_rice": false
-      },
-      {
-        "name": "おかずを弁当箱に詰める",
-        "minutes": 3,
+        "name": "卵焼きを切っておかずを詰める",
+        "minutes": 4,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "在庫登録がないので常備の冷凍食品だけで完結する構成にしました。餃子は前夜に冷蔵庫へ移さず冷凍のまま焼いてOKです。",
+    "comment": "3日連続で冷凍主菜だったので、今日は卵焼きで気分を変えました。卵焼きの粗熱取りの間に副菜を進めると炊飯待ちに収まります。",
     "_usage": {
-      "input_tokens": 3580,
-      "output_tokens": 1328
+      "input_tokens": 3584,
+      "output_tokens": 685
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-09 08:24 JST"
+  "generated_at": "2026-12-10 11:44 JST"
 }
