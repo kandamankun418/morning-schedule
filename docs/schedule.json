@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-11",
-  "date_label": "2026年12月11日（金）",
-  "leave_time": "06:03",
+  "date": "2026-12-12",
+  "date_label": "2026年12月12日（土）",
+  "leave_time": "06:02",
   "target_leave": "06:30",
   "latest_leave": "06:35",
-  "slack_minutes": 26.5,
-  "makespan_minutes": 63.5,
-  "bento_minutes": 29.0,
+  "slack_minutes": 27.5,
+  "makespan_minutes": 62.5,
+  "bento_minutes": 31.0,
   "timeline": [
     {
       "type": "task",
@@ -18,17 +18,6 @@
       "attended": true,
       "background": false,
       "kind": "fixed"
-    },
-    {
-      "type": "task",
-      "id": "bento_1",
-      "name": "冷凍ブロッコリーといんげんをレンジ加熱",
-      "start": "05:00",
-      "end": "05:03",
-      "seconds": 180,
-      "attended": false,
-      "background": false,
-      "kind": "bento"
     },
     {
       "type": "task",
@@ -65,11 +54,11 @@
     },
     {
       "type": "task",
-      "id": "bento_2",
-      "name": "卵液を溶いて調味する",
+      "id": "bento_1",
+      "name": "米をとぎ炊飯をセットする",
       "start": "05:07",
-      "end": "05:10",
-      "seconds": 180,
+      "end": "05:11",
+      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -87,37 +76,48 @@
     },
     {
       "type": "task",
-      "id": "bento_3",
-      "name": "卵焼きを巻きながら焼く",
-      "start": "05:10",
-      "end": "05:17",
-      "seconds": 420,
+      "id": "bento_2",
+      "name": "冷凍からあげを耐熱皿に並べレンジ加熱を開始",
+      "start": "05:11",
+      "end": "05:12",
+      "seconds": 60,
       "attended": true,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "task",
+      "id": "bento_3",
+      "name": "からあげのレンジ加熱待ち（その間に照り焼きだれを合わせる）",
+      "start": "05:12",
+      "end": "05:15",
+      "seconds": 180,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
       "id": "bento_4",
-      "name": "卵焼きを粗熱取り（そのまま置く）",
-      "start": "05:17",
-      "end": "05:22",
-      "seconds": 300,
+      "name": "冷凍ブロッコリーをレンジ加熱",
+      "start": "05:15",
+      "end": "05:18",
+      "seconds": 180,
       "attended": false,
       "background": false,
       "kind": "bento"
     },
     {
       "type": "gap",
-      "seconds": 300
+      "seconds": 360
     },
     {
       "type": "task",
       "id": "bento_5",
-      "name": "いんげんをマヨしょうゆで炒める",
-      "start": "05:22",
-      "end": "05:26",
-      "seconds": 240,
+      "name": "フライパンでからあげを焼き、たれをからめる",
+      "start": "05:18",
+      "end": "05:23",
+      "seconds": 300,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -125,17 +125,39 @@
     {
       "type": "task",
       "id": "bento_6",
-      "name": "ブロッコリーをおかかごまで和える",
-      "start": "05:26",
-      "end": "05:29",
-      "seconds": 180,
+      "name": "同じフライパンで冷凍いんげんを炒め、マヨこしょうで味つけ",
+      "start": "05:23",
+      "end": "05:28",
+      "seconds": 300,
       "attended": true,
       "background": false,
       "kind": "bento"
     },
     {
+      "type": "task",
+      "id": "bento_7",
+      "name": "ブロッコリーの水気を切ってめんつゆとおかかで和える",
+      "start": "05:28",
+      "end": "05:30",
+      "seconds": 120,
+      "attended": true,
+      "background": false,
+      "kind": "bento"
+    },
+    {
+      "type": "task",
+      "id": "bento_8",
+      "name": "おかずの粗熱を取る",
+      "start": "05:30",
+      "end": "05:35",
+      "seconds": 300,
+      "attended": false,
+      "background": false,
+      "kind": "bento"
+    },
+    {
       "type": "gap",
-      "seconds": 480
+      "seconds": 420
     },
     {
       "type": "task",
@@ -172,11 +194,11 @@
     },
     {
       "type": "task",
-      "id": "bento_7",
-      "name": "卵焼きを切っておかずを詰める",
+      "id": "bento_9",
+      "name": "おかずを弁当箱に詰める",
       "start": "05:55",
-      "end": "05:59",
-      "seconds": 240,
+      "end": "05:58",
+      "seconds": 180,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -185,8 +207,8 @@
       "type": "task",
       "id": "bento_pack",
       "name": "お弁当に詰める",
-      "start": "05:59",
-      "end": "06:03",
+      "start": "05:58",
+      "end": "06:02",
       "seconds": 240,
       "attended": true,
       "background": false,
@@ -194,82 +216,94 @@
     }
   ],
   "menu": {
-    "menu_name": "だし風しょうゆ卵焼き弁当",
+    "menu_name": "冷凍からあげの香ばししょうが照り焼き弁当",
     "items": [
       {
         "name": "ごはん（ごま少々）",
-        "note": "炊きあがりに白ごまをふる。",
+        "note": "炊きあがったごはんを弁当箱に詰め、白ごまをふる。",
         "uses_stock": []
       },
       {
-        "name": "だし風しょうゆ卵焼き",
-        "note": "卵2個にめんつゆ・砂糖少々・水大さじ1を混ぜ、巻きながら焼く。",
+        "name": "冷凍からあげの香ばししょうが照り焼き",
+        "note": "レンジで解凍加熱後、フライパンでしょうゆ・みりん・酒・砂糖・しょうがチューブのたれをからめる。",
         "uses_stock": []
       },
       {
-        "name": "冷凍いんげんのマヨしょうゆ炒め",
-        "note": "レンジ解凍後、マヨで炒めてしょうゆをひと回し。",
+        "name": "冷凍いんげんのこしょうマヨ炒め",
+        "note": "凍ったままフライパンで炒め、マヨネーズと粗びきこしょう、塩少々で味つけ。",
         "uses_stock": []
       },
       {
-        "name": "冷凍ブロッコリーのおかかごま和え",
-        "note": "レンジ解凍し水気を切り、かつおぶし・ごま・しょうゆで和える。",
+        "name": "冷凍ブロッコリーのめんつゆおかか和え",
+        "note": "レンジ加熱して水気を切り、めんつゆとかつお節で和える。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "冷凍ブロッコリーといんげんをレンジ加熱",
+        "name": "米をとぎ炊飯をセットする",
+        "minutes": 4,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "冷凍からあげを耐熱皿に並べレンジ加熱を開始",
+        "minutes": 1,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "からあげのレンジ加熱待ち（その間に照り焼きだれを合わせる）",
         "minutes": 3,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "卵液を溶いて調味する",
+        "name": "冷凍ブロッコリーをレンジ加熱",
         "minutes": 3,
+        "attended": false,
+        "needs_rice": false
+      },
+      {
+        "name": "フライパンでからあげを焼き、たれをからめる",
+        "minutes": 5,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "卵焼きを巻きながら焼く",
-        "minutes": 7,
+        "name": "同じフライパンで冷凍いんげんを炒め、マヨこしょうで味つけ",
+        "minutes": 5,
         "attended": true,
         "needs_rice": false
       },
       {
-        "name": "卵焼きを粗熱取り（そのまま置く）",
+        "name": "ブロッコリーの水気を切ってめんつゆとおかかで和える",
+        "minutes": 2,
+        "attended": true,
+        "needs_rice": false
+      },
+      {
+        "name": "おかずの粗熱を取る",
         "minutes": 5,
         "attended": false,
         "needs_rice": false
       },
       {
-        "name": "いんげんをマヨしょうゆで炒める",
-        "minutes": 4,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "ブロッコリーをおかかごまで和える",
+        "name": "おかずを弁当箱に詰める",
         "minutes": 3,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "卵焼きを切っておかずを詰める",
-        "minutes": 4,
         "attended": true,
         "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "3日連続で冷凍主菜だったので、今日は卵焼きで気分を変えました。卵焼きの粗熱取りの間に副菜を進めると炊飯待ちに収まります。",
+    "comment": "卵焼き・餃子・しゅうまいが続いたので、久しぶりのからあげをしょうが風味の照り焼きで目先を変えました。コンロ工程は合計10分ほどなので炊飯待ちに十分収まります。",
     "_usage": {
-      "input_tokens": 3584,
-      "output_tokens": 685
+      "input_tokens": 3572,
+      "output_tokens": 1032
     }
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [],
-  "generated_at": "2026-12-10 11:44 JST"
+  "generated_at": "2026-12-11 14:39 JST"
 }
