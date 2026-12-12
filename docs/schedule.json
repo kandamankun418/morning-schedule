@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
-  "date_label": "2026年12月12日（土）",
-  "leave_time": "06:02",
+  "date": "2026-12-13",
+  "date_label": "2026年12月13日（日）",
+  "leave_time": "05:59",
   "target_leave": "06:30",
   "latest_leave": "06:35",
-  "slack_minutes": 27.5,
-  "makespan_minutes": 62.5,
-  "bento_minutes": 31.0,
+  "slack_minutes": 30.5,
+  "makespan_minutes": 59.5,
+  "bento_minutes": 12.0,
   "timeline": [
     {
       "type": "task",
@@ -55,10 +55,10 @@
     {
       "type": "task",
       "id": "bento_1",
-      "name": "米をとぎ炊飯をセットする",
+      "name": "卵焼きを焼く",
       "start": "05:07",
-      "end": "05:11",
-      "seconds": 240,
+      "end": "05:14",
+      "seconds": 420,
       "attended": true,
       "background": false,
       "kind": "bento"
@@ -77,79 +77,9 @@
     {
       "type": "task",
       "id": "bento_2",
-      "name": "冷凍からあげを耐熱皿に並べレンジ加熱を開始",
-      "start": "05:11",
-      "end": "05:12",
-      "seconds": 60,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_3",
-      "name": "からあげのレンジ加熱待ち（その間に照り焼きだれを合わせる）",
-      "start": "05:12",
-      "end": "05:15",
-      "seconds": 180,
-      "attended": false,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_4",
-      "name": "冷凍ブロッコリーをレンジ加熱",
-      "start": "05:15",
-      "end": "05:18",
-      "seconds": 180,
-      "attended": false,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "gap",
-      "seconds": 360
-    },
-    {
-      "type": "task",
-      "id": "bento_5",
-      "name": "フライパンでからあげを焼き、たれをからめる",
-      "start": "05:18",
-      "end": "05:23",
-      "seconds": 300,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_6",
-      "name": "同じフライパンで冷凍いんげんを炒め、マヨこしょうで味つけ",
-      "start": "05:23",
-      "end": "05:28",
-      "seconds": 300,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_7",
-      "name": "ブロッコリーの水気を切ってめんつゆとおかかで和える",
-      "start": "05:28",
-      "end": "05:30",
-      "seconds": 120,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_8",
       "name": "おかずの粗熱を取る",
-      "start": "05:30",
-      "end": "05:35",
+      "start": "05:14",
+      "end": "05:19",
       "seconds": 300,
       "attended": false,
       "background": false,
@@ -157,14 +87,25 @@
     },
     {
       "type": "gap",
-      "seconds": 420
+      "seconds": 1380
+    },
+    {
+      "type": "task",
+      "id": "bento_pack",
+      "name": "お弁当に詰める",
+      "start": "05:37",
+      "end": "05:41",
+      "seconds": 240,
+      "attended": true,
+      "background": false,
+      "kind": "fixed"
     },
     {
       "type": "task",
       "id": "breakfast",
       "name": "朝ごはんを食べる",
-      "start": "05:37",
-      "end": "05:47",
+      "start": "05:41",
+      "end": "05:51",
       "seconds": 600,
       "attended": true,
       "background": false,
@@ -174,8 +115,8 @@
       "type": "task",
       "id": "brush_teeth",
       "name": "歯を磨く",
-      "start": "05:47",
-      "end": "05:52",
+      "start": "05:51",
+      "end": "05:56",
       "seconds": 300,
       "attended": true,
       "background": false,
@@ -185,100 +126,32 @@
       "type": "task",
       "id": "change_clothes",
       "name": "着替える",
-      "start": "05:52",
-      "end": "05:55",
+      "start": "05:56",
+      "end": "05:59",
       "seconds": 180,
-      "attended": true,
-      "background": false,
-      "kind": "fixed"
-    },
-    {
-      "type": "task",
-      "id": "bento_9",
-      "name": "おかずを弁当箱に詰める",
-      "start": "05:55",
-      "end": "05:58",
-      "seconds": 180,
-      "attended": true,
-      "background": false,
-      "kind": "bento"
-    },
-    {
-      "type": "task",
-      "id": "bento_pack",
-      "name": "お弁当に詰める",
-      "start": "05:58",
-      "end": "06:02",
-      "seconds": 240,
       "attended": true,
       "background": false,
       "kind": "fixed"
     }
   ],
   "menu": {
-    "menu_name": "冷凍からあげの香ばししょうが照り焼き弁当",
+    "menu_name": "在庫活用のお弁当",
     "items": [
       {
-        "name": "ごはん（ごま少々）",
-        "note": "炊きあがったごはんを弁当箱に詰め、白ごまをふる。",
+        "name": "ご飯",
+        "note": "炊きたてを詰める。",
         "uses_stock": []
       },
       {
-        "name": "冷凍からあげの香ばししょうが照り焼き",
-        "note": "レンジで解凍加熱後、フライパンでしょうゆ・みりん・酒・砂糖・しょうがチューブのたれをからめる。",
-        "uses_stock": []
-      },
-      {
-        "name": "冷凍いんげんのこしょうマヨ炒め",
-        "note": "凍ったままフライパンで炒め、マヨネーズと粗びきこしょう、塩少々で味つけ。",
-        "uses_stock": []
-      },
-      {
-        "name": "冷凍ブロッコリーのめんつゆおかか和え",
-        "note": "レンジ加熱して水気を切り、めんつゆとかつお節で和える。",
+        "name": "卵焼き",
+        "note": "卵2個に少量の砂糖と塩で焼く。",
         "uses_stock": []
       }
     ],
     "steps": [
       {
-        "name": "米をとぎ炊飯をセットする",
-        "minutes": 4,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "冷凍からあげを耐熱皿に並べレンジ加熱を開始",
-        "minutes": 1,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "からあげのレンジ加熱待ち（その間に照り焼きだれを合わせる）",
-        "minutes": 3,
-        "attended": false,
-        "needs_rice": false
-      },
-      {
-        "name": "冷凍ブロッコリーをレンジ加熱",
-        "minutes": 3,
-        "attended": false,
-        "needs_rice": false
-      },
-      {
-        "name": "フライパンでからあげを焼き、たれをからめる",
-        "minutes": 5,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "同じフライパンで冷凍いんげんを炒め、マヨこしょうで味つけ",
-        "minutes": 5,
-        "attended": true,
-        "needs_rice": false
-      },
-      {
-        "name": "ブロッコリーの水気を切ってめんつゆとおかかで和える",
-        "minutes": 2,
+        "name": "卵焼きを焼く",
+        "minutes": 7,
         "attended": true,
         "needs_rice": false
       },
@@ -287,23 +160,16 @@
         "minutes": 5,
         "attended": false,
         "needs_rice": false
-      },
-      {
-        "name": "おかずを弁当箱に詰める",
-        "minutes": 3,
-        "attended": true,
-        "needs_rice": true
       }
     ],
     "stock_consumed": [],
-    "comment": "卵焼き・餃子・しゅうまいが続いたので、久しぶりのからあげをしょうが風味の照り焼きで目先を変えました。コンロ工程は合計10分ほどなので炊飯待ちに十分収まります。",
-    "_usage": {
-      "input_tokens": 3572,
-      "output_tokens": 1032
-    }
+    "comment": "APIを使わずに生成した予備の献立です。",
+    "_fallback": true
   },
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
-  "warnings": [],
-  "generated_at": "2026-12-11 14:39 JST"
+  "warnings": [
+    "献立の生成に失敗したため、予備の献立を表示しています（400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwHp5CCgatQciHSaRd5A, path: /v1/messages, type: invalid_request_error)）"
+  ],
+  "generated_at": "2026-12-12 14:36 JST"
 }
