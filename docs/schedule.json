@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "date_label": "2026年12月19日（土）",
+  "date": "2026-12-20",
+  "date_label": "2026年12月20日（日）",
   "leave_time": "05:59",
   "target_leave": "06:30",
   "latest_leave": "06:35",
@@ -169,7 +169,7 @@
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [
-    "献立の生成に失敗したため、予備の献立を表示しています（400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci7ikYAWjWPv3iHMcXYAz, path: /v1/messages, type: invalid_request_error)）"
+    "献立の生成に失敗したため、予備の献立を表示しています（400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9bSJ5dFfBTJcHosJKET, path: /v1/messages, type: invalid_request_error)）"
   ],
-  "generated_at": "2026-12-18 02:49 JST"
+  "generated_at": "2026-12-19 02:35 JST"
 }
