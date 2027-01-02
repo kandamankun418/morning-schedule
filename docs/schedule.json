@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-03",
-  "date_label": "2027年1月3日（日）",
+  "date": "2027-01-04",
+  "date_label": "2027年1月4日（月）",
   "leave_time": "05:59",
   "target_leave": "06:30",
   "latest_leave": "06:35",
@@ -169,7 +169,7 @@
   "stock": [],
   "stock_edit_url": "https://github.com/kandamankun418/morning-schedule/edit/main/data/stock.json",
   "warnings": [
-    "献立の生成に失敗したため、予備の献立を表示しています（400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicGJACXQiuKA6cvjcoGA, path: /v1/messages, type: invalid_request_error)）"
+    "献立の生成に失敗したため、予備の献立を表示しています（400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cie2rPahuNMrE3n5jiyxn, path: /v1/messages, type: invalid_request_error)）"
   ],
-  "generated_at": "2027-01-02 04:40 JST"
+  "generated_at": "2027-01-03 03:05 JST"
 }
